@@ -1,68 +1,27 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=190&section=header&text=Claudio%20Souza&fontColor=ffffff&fontSize=48&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack%20%C2%B7%20Campinas%2FSP&descAlignY=60&descSize=18" alt="Claudio Souza" />
-
-<a href="https://cloudsouzaservice.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-cloudsouzaservice-2563eb?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfólio" /></a>
-<a href="https://routfinder.vercel.app"><img src="https://img.shields.io/badge/Demo%20ao%20vivo-RoutFinder-0f172a?style=for-the-badge&logo=maplibre&logoColor=white" alt="RoutFinder" /></a>
-<img src="https://img.shields.io/badge/Dispon%C3%ADvel%20para%20projetos-freelance-16a34a?style=for-the-badge" alt="Freelance" />
-
+<a href="https://cloudsouzaservice.vercel.app"><img src="assets/hero.svg" alt="Claudio Souza, desenvolvedor full-stack e automação, disponível para freelas e contratos" width="100%" /></a>
 </div>
 
-## Sobre
+<img src="assets/head-stack.svg" alt="01 Stack" width="100%" />
+<img src="assets/stack.svg" alt="Stack: front-end, back-end, dados e infraestrutura, IA e fluxo" width="100%" />
 
-Sou dev full stack e faz mais de 5 anos que desenvolvo sistema sob medida pra empresa: ERP, CRM, dashboard, integração e automação. Pego o projeto desde a primeira conversa até o deploy e continuo dando suporte depois.
-
-Uso IA (Claude Code, Codex) pra ganhar velocidade, mas reviso e testo tudo antes de entregar.
-
-## Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,ts,js,python,php,laravel,cs,dotnet,angular,nestjs&perline=12" alt="Stack principal" />
-<br />
-<img src="https://skillicons.dev/icons?i=postgres,redis,prisma,docker,aws,git,vercel,tailwind&perline=9" alt="Dados e infra" />
-
-</div>
-
-## Projetos em destaque
-
+<img src="assets/head-projetos.svg" alt="02 Projetos" width="100%" />
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/CloudBlackhand/RoutFinder">RoutFinder</a></h3>
-      Sistema de operação pra provedores de internet. O gestor monta as rotas do dia, acompanha os instaladores no mapa em tempo real e controla clientes, planos, contratos, cobrança, chamados e agenda.
-      <br /><br />
-      <sub>Next.js · React · TypeScript · Postgres · MapLibre · OSRM</sub>
-      <br />
-      <a href="https://routfinder.vercel.app">Ver demo ao vivo</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/CloudBlackhand/VercelMelhorPreco">MelhorPreço.net</a></h3>
-      Comparador de planos de internet por CEP, com cobertura calculada a partir de mapas KML das operadoras.
-      <br /><br />
-      <sub>Next.js · TypeScript · Prisma · Postgres · Turf.js</sub>
-    </td>
+    <td width="50%"><a href="https://routfinder.vercel.app"><img src="assets/p-routfinder.svg" alt="RoutFinder: sistema de operação para provedores de internet" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/CloudBlackhand/VercelMelhorPreco"><img src="assets/p-melhorpreco.svg" alt="MelhorPreço.net: comparador de planos de internet por CEP" width="100%" /></a></td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/CloudBlackhand/Stoch">Stochos</a></h3>
-      Aplicativo desktop para Windows que envia mensagens com anexo (como PDF de fatura) pelo WhatsApp, com licenciamento por cliente.
-      <br /><br />
-      <sub>TypeScript · Electron · WhatsApp</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/CloudBlackhand/VISION">VISION</a> e <a href="https://github.com/CloudBlackhand/Vion">ViON</a></h3>
-      Sites com cena 3D que reage ao scroll: uma landing de venda de carros e um site institucional pra canal de vendas de operadoras.
-      <br /><br />
-      <sub>Next.js · Three.js · TypeScript</sub>
-    </td>
+    <td width="50%"><a href="https://github.com/CloudBlackhand/Stoch"><img src="assets/p-stochos.svg" alt="Stochos: app desktop de envio de mensagens com anexo" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/CloudBlackhand/VISION"><img src="assets/p-3d.svg" alt="VISION e ViON: sites com cena 3D" width="100%" /></a></td>
   </tr>
 </table>
 
-## Fale comigo
-
-Tem um sistema pra tirar do papel ou um processo chato pra automatizar? Chama pelo [portfólio](https://cloudsouzaservice.vercel.app).
+<img src="assets/head-contato.svg" alt="03 Contato" width="100%" />
+<a href="https://wa.me/5521971364919"><img src="assets/contact.svg" alt="Tem um sistema pra tirar do papel? Fale no WhatsApp ou abra o portfólio" width="100%" /></a>
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CloudBlackhand&layout=compact&hide_border=true&theme=default&langs_count=6" alt="Linguagens mais usadas" />
+
+[WhatsApp](https://wa.me/5521971364919) · [Portfólio](https://cloudsouzaservice.vercel.app) · [RoutFinder ao vivo](https://routfinder.vercel.app)
+
 </div>
