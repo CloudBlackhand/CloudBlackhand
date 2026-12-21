@@ -4,7 +4,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/head-projetos-dark.svg"><img src="assets/head-projetos-light.svg" alt="Projetos" width="100%" /></picture>
 <a href="https://routfinder.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p1-dark.svg"><img src="assets/p1-light.svg" alt="RoutFinder: operação para provedores de internet, com demo ao vivo" width="100%" /></picture></a>
-<a href="https://github.com/CloudBlackhand/VercelMelhorPreco"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p2-dark.svg"><img src="assets/p2-light.svg" alt="MelhorPreço.net: comparador de planos de internet por CEP" width="100%" /></picture></a>
+<a href="https://cloudsouzaservice.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p2-dark.svg"><img src="assets/p2-light.svg" alt="MelhorPreço.net: comparador de planos de internet por CEP" width="100%" /></picture></a>
 <a href="https://github.com/CloudBlackhand/Stoch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p3-dark.svg"><img src="assets/p3-light.svg" alt="Stochos: app desktop de envio de mensagens com anexo" width="100%" /></picture></a>
 <a href="https://github.com/CloudBlackhand/VISION"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/p4-dark.svg"><img src="assets/p4-light.svg" alt="VISION e ViON: sites com cena 3D" width="100%" /></picture></a>
 
